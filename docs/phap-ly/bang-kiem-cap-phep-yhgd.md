@@ -1,6 +1,6 @@
 # Bảng kiểm điều kiện và hồ sơ cấp phép: Y học gia đình trong phòng khám đa khoa
 
-Bản 6, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
+Bản 7, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
 
 > **Mức độ tin cậy.** Nội dung điều khoản được đọc qua công cụ tóm tắt trang web, chưa đối chiếu từng chữ với bản có chữ ký. Trước khi nộp hồ sơ, cần đối chiếu bản gốc và hỏi bộ phận một cửa của Sở Y tế Hà Nội. Chỗ là suy luận được ghi rõ "suy luận".
 
@@ -81,7 +81,8 @@ Không thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Danh sách 
 | ☐ | Quản lý sức khỏe ban đầu, dự phòng, cấp cứu và khám ban đầu, chuyển và nhận lại người bệnh | Có phạm vi YHGĐ | Luật KBCB Điều 81 khoản 2 |
 | ☐ | Khám, phục hồi chức năng, chăm sóc giảm nhẹ, chăm sóc cuối đời tại nhà | Đủ người hành nghề, thiết bị phù hợp quy mô và phạm vi | Luật KBCB Điều 79 khoản 1b, 2a; Điều 81 khoản 2d |
 | ☐ | Khám từ xa | Phải **công bố riêng** (mục 5A.1); trong phạm vi hành nghề; chỉ **điều trị** từ xa với bệnh thuộc danh mục của Bộ Y tế | Luật KBCB Điều 80 khoản 1; NĐ96 Điều 87 |
-| ☐ | Hồ sơ bệnh án giấy hoặc điện tử, lưu trữ và bảo mật | Giá trị pháp lý như nhau | Luật KBCB Điều 69 |
+| ☑ | Bệnh án điện tử | Đã có; chưa kiểm tra chức năng ([yêu cầu ở mục 6](phuong-an-thiet-bi-ky-thuat-yhgd.md)). Hạn cho cơ sở ngoài bệnh viện có điều trị ngoại trú: **31/12/2026** | Luật KBCB Điều 69; Thông tư 13/2025/TT-BYT Điều 4 |
+| ☐ | Đơn thuốc điện tử gửi Hệ thống đơn thuốc quốc gia | Hạn: trước 01/01/2026 | Thông tư 26/2025/TT-BYT khoản 6 Điều 12, khoản 3 Điều 13 |
 | ☐ | Hồ sơ quản lý sức khỏe cá nhân theo Quyết định 831/QĐ-BYT | Xem lưu ý về Thông tư 21 ở mục 7 | Thông tư 21/2019 Điều 2 |
 
 ## 4. Cơ quan cấp phép

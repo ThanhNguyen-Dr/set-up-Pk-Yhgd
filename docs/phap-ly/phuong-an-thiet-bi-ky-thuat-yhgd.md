@@ -1,6 +1,6 @@
 # Phương án dự kiến: thiết bị, kỹ thuật, khám tại nhà và khám từ xa của Y học gia đình
 
-Bản dự kiến 2, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
+Bản dự kiến 3, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
 
 > **Đây là đề xuất chuyên môn để bác sỹ phụ trách duyệt.** Pháp luật yêu cầu thiết bị phù hợp danh mục kỹ thuật và phạm vi đăng ký (Nghị định 96/2023, khoản 3 Điều 40), nhưng chưa tìm thấy danh mục thiết bị bắt buộc riêng cho Y học gia đình (YHGĐ).
 
@@ -20,6 +20,24 @@ Khám tại nhà và khám từ xa đi theo hai đường thủ tục khác nhau
 |---|---|---|
 | Khám tại phòng khám và **tại nhà** | Cùng hồ sơ điều chỉnh giấy phép để bổ sung YHGĐ | Sau khi có văn bản cho phép |
 | **Khám từ xa** | Hồ sơ **công bố riêng** theo Điều 87 Nghị định 96/2023 | Sau khi được cho phép YHGĐ **và** hoàn tất công bố (mục 5) |
+
+### Tình trạng quy định
+
+Tra cứu ngày 24/12/2026. "Chưa có" nghĩa là chưa tìm thấy trong các văn bản đã tra, không phải khẳng định chắc chắn không tồn tại.
+
+| Nội dung | Tình trạng | Ghi chú |
+|---|---|---|
+| Bổ sung phạm vi YHGĐ, điều kiện bác sỹ | **Đã có** | Luật Khám bệnh, chữa bệnh Điều 81; Nghị định 96/2023 khoản 11 Điều 40 |
+| Điều kiện chung của khám tại nhà | **Đã có** | Luật, khoản 2a Điều 79 |
+| Bán kính khám tại nhà | **Chưa có** | Dưới 10 km là quyết định của dự án |
+| Tiêu chí nhận bệnh, quy trình, số người mỗi lượt khám tại nhà | **Chưa có** | Phòng khám tự ban hành quy trình |
+| Danh mục kỹ thuật tại nhà | **Chưa chắc** | Thông tư 21/2019 có danh mục, nhưng chưa khẳng định được hiệu lực. Danh mục mới nằm trong dự thảo tháng 8/2026 |
+| Danh mục thiết bị tối thiểu riêng cho YHGĐ, túi khám tại nhà | **Chưa có** | Theo nguyên tắc phù hợp danh mục kỹ thuật (Nghị định 96, khoản 3 Điều 40) |
+| Điều kiện và công bố khám từ xa | **Đã có, đang dự thảo sửa** | Nghị định 96 Điều 87; dự thảo ngày 02/11/2026, dự kiến hiệu lực 01/03/2027 |
+| Bệnh được điều trị từ xa | **Đã có** | Thông tư 30/2023/TT-BYT |
+| Bảo hiểm y tế cho YHGĐ, khám tại nhà, từ xa | **Đang dự thảo** | Đăng ngày 04/8/2026, đề xuất hiệu lực 01/01/2027. Chưa thấy bản ban hành |
+| Bệnh án điện tử | **Đã có** | Thông tư 13/2025/TT-BYT. Hạn cho cơ sở ngoài bệnh viện có điều trị ngoại trú: **31/12/2026** |
+| Đơn thuốc điện tử | **Đã có** | Thông tư 26/2025/TT-BYT. Hạn cho cơ sở ngoài bệnh viện: trước 01/01/2026 |
 
 ## 2. Danh mục kỹ thuật dự kiến
 
@@ -119,7 +137,7 @@ Tại nhà, điện tim cầm tay là lựa chọn thêm, chưa đưa vào giai 
 
 - ☐ Phòng hoặc góc riêng, kín đáo, đủ sáng, cách âm vừa đủ (có thể dùng phòng YHGĐ theo khung giờ)
 - ☐ Máy tính có camera, micro, tai nghe; đường truyền chính và dự phòng
-- ☐ Phần mềm khám từ xa kết nối bệnh án: tài khoản riêng từng người, phân quyền, nhật ký truy cập, mã hóa, sao lưu
+- ☐ Bệnh án điện tử có các chức năng nêu ở mục 6
 - ☐ Số điện thoại dự phòng khi mất kết nối
 
 ## 4. Kế hoạch khám tại nhà
@@ -134,11 +152,15 @@ Khám tại nhà không thuộc nhóm phải xin sự đồng ý riêng của c�
 
 ### 4.2. Đối tượng và phạm vi đề xuất
 
+*Chưa có quy định chi tiết; các tiêu chí dưới là đề xuất chuyên môn.*
+
 - **Nhận:** người cao tuổi hạn chế đi lại, người khuyết tật nặng, sau xuất viện, bệnh mạn tính đã ổn định, người cần chăm sóc vết thương hoặc phòng loét.
 - **Không nhận tại nhà:** đau ngực, khó thở cấp, yếu liệt đột ngột, rối loạn ý thức, chảy máu nhiều, sốc, sốt cao ở trẻ dưới 3 tháng. Hướng dẫn gọi 115 hoặc đến cơ sở cấp cứu.
-- **Bán kính:** giả định 5 đến 7 km quanh phòng khám, để đi trong khoảng 30 phút.
+- **Bán kính:** dưới 10 km quanh phòng khám. *Chưa có quy định về bán kính; đây là quyết định của dự án, ngày 24/12/2026.*
 
 ### 4.3. Quy trình một lượt
+
+*Chưa có quy định chi tiết; phòng khám tự ban hành quy trình.*
 
 1. **Tiếp nhận:** xác minh người bệnh, địa chỉ, người liên hệ; sàng lọc dấu hiệu nguy hiểm.
 2. **Phân công:** người phụ trách giao việc bằng văn bản hoặc trên phần mềm, ghi người đi, giờ đi.
@@ -172,6 +194,8 @@ Dự thảo sửa Nghị định 96 có sửa Điều 87, nên cần kiểm tra 
 
 ### 5.3. Nhóm bệnh đề xuất cho đợt đầu
 
+*Danh mục bệnh đã có quy định. Cột điều kiện là đề xuất chuyên môn.*
+
 Chọn từ danh mục 50 bệnh, tình trạng bệnh của Thông tư 30/2023/TT-BYT, ưu tiên bệnh YHGĐ quản lý lâu dài:
 
 | Nhóm | Bệnh trong danh mục | Điều kiện đề xuất |
@@ -187,6 +211,8 @@ Danh mục còn các bệnh khác như sốt xuất huyết không có dấu hi�
 
 ### 5.4. Quy trình một lượt
 
+*Chưa có quy trình mẫu trong các văn bản đã tra; đây là đề xuất chuyên môn.*
+
 1. **Đặt lịch:** sàng lọc dấu hiệu nguy hiểm, kiểm tra bệnh có trong danh mục.
 2. **Xác thực:** hai thông tin định danh, địa chỉ hiện tại, số điện thoại người thân.
 3. **Đồng ý:** giải thích giới hạn của khám từ xa, ghi nhận đồng ý.
@@ -198,25 +224,71 @@ Danh mục còn các bệnh khác như sốt xuất huyết không có dấu hi�
 
 Đề xuất lần khám đầu của mỗi người bệnh là khám trực tiếp, tại phòng khám hoặc tại nhà.
 
-## 6. Trình tự triển khai
+## 6. Yêu cầu về bệnh án điện tử
+
+**Phạm vi hiện tại:** phòng khám đã có bệnh án điện tử, chưa có thông tin về phần mềm. Mục này chỉ nêu yêu cầu và chức năng cần có. Chưa chọn phần mềm, chưa khảo sát hay thiết kế kết nối ở thời điểm này.
+
+### 6.1. Yêu cầu theo quy định
+
+| ☐ | Yêu cầu | Căn cứ |
+|---|---|---|
+| ☑ | Có bệnh án điện tử (theo người phụ trách dự án; chưa kiểm tra chức năng) | Thông tư 13/2025, Điều 4: hoàn thành chậm nhất 31/12/2026 |
+| ☐ | Bệnh án gắn với số định danh cá nhân của người bệnh | Thông tư 13/2025, Điều 1 |
+| ☐ | Có máy trạm, mạng, máy chủ, lưu trữ dự phòng, thiết bị bảo mật; phục hồi và truy xuất được dữ liệu | Thông tư 13/2025, Điều 2 |
+| ☐ | Nhân viên y tế và người bệnh ký hoặc xác nhận được bằng chữ ký điện tử, sinh trắc học hoặc hình thức điện tử hợp pháp khác | Thông tư 13/2025, Điều 3 |
+| ☐ | Phòng khám có quy chế lập, cập nhật, lưu trữ, sử dụng bệnh án và an toàn thông tin | Thông tư 13/2025, Điều 6 |
+| ☐ | Gửi đơn thuốc điện tử lên Hệ thống đơn thuốc quốc gia ngay sau khi khám, với các trường hợp thuộc diện quy định | Thông tư 26/2025, khoản 6 Điều 12 |
+| ☐ | Truyền tải, lưu trữ dữ liệu khám từ xa an toàn, bảo mật | Nghị định 96/2023, khoản 1 Điều 87 |
+
+### 6.2. Chức năng cần có cho YHGĐ
+
+*Đề xuất chuyên môn, chưa có quy định riêng cho YHGĐ.*
+
+- ☐ **Hồ sơ dài hạn:** tiền sử, dị ứng, tiêm chủng, thuốc đang dùng, danh sách vấn đề sức khỏe
+- ☐ **Hồ sơ gia đình:** liên kết các thành viên, tiền sử gia đình
+- ☐ **Quản lý bệnh mạn tính:** mục tiêu điều trị, biểu đồ chỉ số, nhắc tái khám
+- ☐ **Dự phòng:** lịch sàng lọc theo tuổi và nguy cơ, thang đo sàng lọc
+- ☐ **Chuyển tuyến:** giấy chuyển và nhận lại thông tin sau chuyển
+- ☐ **Kết quả cận lâm sàng:** nhận từ xét nghiệm và chẩn đoán hình ảnh
+
+### 6.3. Chức năng cần có cho khám tại nhà
+
+*Đề xuất chuyên môn, chưa có quy định riêng.*
+
+- ☐ Loại lượt khám "tại nhà", ghi địa chỉ, người đi, giờ đi và giờ về
+- ☐ Nhập bệnh án trên thiết bị di động, có cách xử lý khi mất mạng
+- ☐ Ghi nhận đồng ý của người bệnh, ảnh vết thương
+- ☐ Theo dõi mẫu xét nghiệm lấy tại nhà
+
+### 6.4. Chức năng cần có cho khám từ xa
+
+*Đề xuất chuyên môn, trừ phần an toàn và bảo mật dữ liệu ở mục 6.1.*
+
+- ☐ Loại lượt khám "từ xa", đặt lịch, xác thực người bệnh
+- ☐ Gọi video trong hệ thống hoặc gắn được với lượt khám
+- ☐ Ghi nhận đồng ý, số đo người bệnh tự đo
+- ☐ Đánh dấu bệnh thuộc danh mục Thông tư 30/2023
+- ☐ Phân quyền, tài khoản riêng từng người, nhật ký truy cập
+
+## 7. Trình tự triển khai
 
 | Bước | Việc | Phụ thuộc |
 |---|---|---|
 | 1 | Chốt danh mục kỹ thuật, thiết bị; điền mã kỹ thuật | Danh mục đã phê duyệt của phòng khám |
 | 2 | Nộp hồ sơ điều chỉnh giấy phép, gồm khám tại nhà | Bước 1 |
-| 3 | Song song: chọn phần mềm khám từ xa, viết quy trình bảo mật, tập huấn | Không phải chờ bước 2 |
+| 3 | Đối chiếu bệnh án điện tử hiện có với mục 6. **Tạm dừng, chưa làm ở thời điểm này** | Có thông tin phần mềm |
 | 4 | Được cho phép YHGĐ: bắt đầu khám tại phòng khám và tại nhà | Tối đa 15 ngày làm việc, hoặc 40 ngày nếu thẩm định thực tế |
 | 5 | Nộp hồ sơ công bố khám từ xa | Bước 3 và 4 |
 | 6 | Bắt đầu khám từ xa | Khoảng 10 ngày sau bước 5 |
 
-Đối tượng, bán kính, nhóm bệnh đợt đầu và các bước quy trình ở mục 4, 5 là đề xuất chuyên môn, cần bác sỹ phụ trách và người chịu trách nhiệm chuyên môn duyệt.
+Đối tượng, nhóm bệnh đợt đầu và các bước quy trình ở mục 4, 5 là đề xuất chuyên môn, cần bác sỹ phụ trách và người chịu trách nhiệm chuyên môn duyệt.
 
-## 7. Điểm cần quyết hoặc bổ sung
+## 8. Điểm cần quyết hoặc bổ sung
 
-1. Phần mềm khám từ xa: phòng khám đã có hệ thống bệnh án điện tử nào chưa.
+1. Thông tin phần mềm bệnh án điện tử hiện có, bổ sung sau.
 2. Danh mục kỹ thuật đã được phê duyệt của phòng khám, để lọc phần trùng và điền mã.
 3. Điều dưỡng và kỹ thuật y được phân công cho YHGĐ, và người đi khám tại nhà.
-4. Thu phí: bảo hiểm y tế cho khám tại nhà và từ xa còn chờ thông tư (dự thảo tháng 8/2026), nên giả định ban đầu là người bệnh tự chi trả.
+4. Thu phí: bảo hiểm y tế cho khám tại nhà và từ xa còn chờ thông tư (dự thảo ngày 04/8/2026, đề xuất hiệu lực 01/01/2027), nên giả định ban đầu là người bệnh tự chi trả.
 
 ## Nguồn
 
@@ -224,6 +296,8 @@ Danh mục còn các bệnh khác như sốt xuất huyết không có dấu hi�
 - [Dự thảo Thông tư thanh toán bảo hiểm y tế, phụ lục đối chiếu Thông tư 21/2019](https://xaydungchinhsach.chinhphu.vn/toan-van-du-thao-thong-tu-quy-dinh-thanh-toan-bao-hiem-y-te-doi-voi-kham-chua-benh-y-hoc-gia-dinh-tai-nha-tu-xa-119260804164624105.htm)
 - [Nghị định 96/2023/NĐ-CP, Điều 87](https://hethongphapluat.com/nghi-dinh-96-2023-nd-cp-huong-dan-luat-kham-benh-chua-benh/dieu-87) và [Điều 82](https://hethongphapluat.com/nghi-dinh-96-2023-nd-cp-huong-dan-luat-kham-benh-chua-benh/dieu-82) (trang tra cứu)
 - [Danh mục 50 bệnh khám từ xa, Thông tư 30/2023/TT-BYT](https://luatminhkhue.vn/danh-muc-benh-tinh-trang-benh-duoc-kham-chua-benh-tu-xa.aspx) (trang tra cứu)
+- [Thông tư 13/2025/TT-BYT về bệnh án điện tử](https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Thong-tu-13-2025-TT-BYT-huong-dan-trien-khai-ho-so-benh-an-dien-tu-660113.aspx) (trang tra cứu, nội dung hiển thị một phần)
+- [Thông tư 26/2025/TT-BYT về kê đơn thuốc](https://luatvietnam.vn/y-te/thong-tu-26-2025-tt-byt-quy-dinh-ke-don-thuoc-hoa-duoc-sinh-pham-tai-co-so-kham-chua-benh-404246-d1.html) (trang tra cứu)
 - [Luật Khám bệnh, chữa bệnh, văn bản hợp nhất 2026](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/26-vbhn-vpqh.pdf)
 
 Các văn bản được đọc qua công cụ tóm tắt web, cần đối chiếu bản gốc trước khi nộp.
