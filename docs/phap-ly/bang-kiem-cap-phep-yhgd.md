@@ -1,6 +1,6 @@
 # Bảng kiểm điều kiện và hồ sơ cấp phép: Y học gia đình trong phòng khám đa khoa
 
-Bản 5, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
+Bản 6, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
 
 > **Mức độ tin cậy.** Nội dung điều khoản được đọc qua công cụ tóm tắt trang web, chưa đối chiếu từng chữ với bản có chữ ký. Trước khi nộp hồ sơ, cần đối chiếu bản gốc và hỏi bộ phận một cửa của Sở Y tế Hà Nội. Chỗ là suy luận được ghi rõ "suy luận".
 
@@ -80,7 +80,7 @@ Không thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Danh sách 
 |---|---|---|---|
 | ☐ | Quản lý sức khỏe ban đầu, dự phòng, cấp cứu và khám ban đầu, chuyển và nhận lại người bệnh | Có phạm vi YHGĐ | Luật KBCB Điều 81 khoản 2 |
 | ☐ | Khám, phục hồi chức năng, chăm sóc giảm nhẹ, chăm sóc cuối đời tại nhà | Đủ người hành nghề, thiết bị phù hợp quy mô và phạm vi | Luật KBCB Điều 79 khoản 1b, 2a; Điều 81 khoản 2d |
-| ☐ | Khám từ xa | Trong phạm vi hành nghề; chỉ **điều trị** từ xa với bệnh thuộc danh mục của Bộ Y tế | Luật KBCB Điều 80 khoản 1; NĐ96 Điều 87 |
+| ☐ | Khám từ xa | Phải **công bố riêng** (mục 5A.1); trong phạm vi hành nghề; chỉ **điều trị** từ xa với bệnh thuộc danh mục của Bộ Y tế | Luật KBCB Điều 80 khoản 1; NĐ96 Điều 87 |
 | ☐ | Hồ sơ bệnh án giấy hoặc điện tử, lưu trữ và bảo mật | Giá trị pháp lý như nhau | Luật KBCB Điều 69 |
 | ☐ | Hồ sơ quản lý sức khỏe cá nhân theo Quyết định 831/QĐ-BYT | Xem lưu ý về Thông tư 21 ở mục 7 | Thông tư 21/2019 Điều 2 |
 
@@ -109,6 +109,18 @@ Tài liệu chứng minh nên chuẩn bị (suy luận từ điều kiện ở m
 - ☑ Mặt bằng có diện tích phòng YHGĐ, tối thiểu 10 m²
 - ☐ Danh sách thiết bị YHGĐ: đã có [phương án dự kiến](phuong-an-thiet-bi-ky-thuat-yhgd.md), chờ duyệt
 - ☐ Danh mục kỹ thuật YHGĐ đề xuất, gồm dịch vụ tại nhà: đã có [phương án dự kiến](phuong-an-thiet-bi-ky-thuat-yhgd.md), chờ duyệt
+
+### 5A.1. Hồ sơ công bố khám từ xa (nộp sau khi được cho phép YHGĐ)
+
+Căn cứ: khoản 2, 3 Điều 87 NĐ96. Cơ quan tiếp nhận xử lý trong 10 ngày.
+
+- ☐ Văn bản đề nghị công bố, nêu thời gian bắt đầu
+- ☐ Bản sao giấy phép hoạt động, trừ khi đã kết nối trên hệ thống quốc gia
+- ☐ Danh sách người hành nghề kèm số giấy phép hành nghề
+- ☐ Danh mục dịch vụ khám từ xa
+- ☐ Tài liệu chứng minh hạ tầng kỹ thuật, an toàn và bảo mật dữ liệu
+
+Kế hoạch chi tiết: [mục 5 của phương án](phuong-an-thiet-bi-ky-thuat-yhgd.md).
 
 ### 5B. Hồ sơ cấp mới PKĐK, có thẩm định YHGĐ (chỉ để tham khảo)
 
@@ -189,7 +201,7 @@ Tờ trình không nhắc riêng đến YHGĐ hay phòng khám của trường �
 
 1. ☑ Có giấy phép hoạt động, phòng YHGĐ và giấy tờ nhân sự. Khi soạn hồ sơ, đối chiếu lại số giấy phép, cơ quan cấp, địa chỉ và phạm vi chuyên môn.
 2. ☐ Duyệt [phương án thiết bị và danh mục kỹ thuật](phuong-an-thiet-bi-ky-thuat-yhgd.md).
-3. ☐ Soạn đơn Mẫu 02 và bản kê khai Mẫu 08.
+3. ☐ Soạn đơn Mẫu 02 và bản kê khai Mẫu 08, gồm khám tại nhà; chuẩn bị hồ sơ công bố khám từ xa.
 4. ☐ Hỏi cơ quan cấp phép: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
 5. ☐ Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
 
