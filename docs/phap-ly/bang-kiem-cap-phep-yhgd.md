@@ -1,6 +1,6 @@
 # Bảng kiểm điều kiện và hồ sơ cấp phép: Y học gia đình trong phòng khám đa khoa
 
-Bản 7, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
+Bản 8, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
 
 > **Mức độ tin cậy.** Nội dung điều khoản được đọc qua công cụ tóm tắt trang web, chưa đối chiếu từng chữ với bản có chữ ký. Trước khi nộp hồ sơ, cần đối chiếu bản gốc và hỏi bộ phận một cửa của Sở Y tế Hà Nội. Chỗ là suy luận được ghi rõ "suy luận".
 
@@ -109,7 +109,7 @@ Tài liệu chứng minh nên chuẩn bị (suy luận từ điều kiện ở m
 - ☑ Danh sách đăng ký hành nghề cập nhật
 - ☑ Mặt bằng có diện tích phòng YHGĐ, tối thiểu 10 m²
 - ☐ Danh sách thiết bị YHGĐ: đã có [phương án dự kiến](phuong-an-thiet-bi-ky-thuat-yhgd.md), chờ duyệt
-- ☐ Danh mục kỹ thuật YHGĐ đề xuất, gồm dịch vụ tại nhà: đã có [phương án dự kiến](phuong-an-thiet-bi-ky-thuat-yhgd.md), chờ duyệt
+- ☐ Danh mục kỹ thuật YHGĐ, gồm dịch vụ tại nhà: **để trống, chờ thông tư mới về phạm vi hành nghề YHGĐ** ([các dự thảo đã tìm](phuong-an-thiet-bi-ky-thuat-yhgd.md))
 
 ### 5A.1. Hồ sơ công bố khám từ xa (nộp sau khi được cho phép YHGĐ)
 
@@ -184,6 +184,7 @@ Thông tư 46/2026/TT-BYT ngày 15/11/2026 áp dụng cho cơ sở đã được
 |---|---|---|
 | Nghị định sửa đổi NĐ96 | Dự thảo, dự kiến trình Chính phủ tháng 12/2026, hiệu lực 01/03/2027. Chưa thấy bản ban hành | Xem danh sách dưới |
 | Thông tư thanh toán bảo hiểm y tế cho YHGĐ, khám tại nhà, từ xa | Dự thảo đăng 04/8/2026, đề xuất hiệu lực 01/01/2027. Chưa thấy bản ban hành | Khả năng thu bảo hiểm y tế cho YHGĐ |
+| Thông tư về phạm vi hành nghề YHGĐ | **Chưa tìm thấy dự thảo.** Mới có hội thảo định hướng của Bộ Y tế ngày 16/12/2026 | Danh mục kỹ thuật, ngày nộp hồ sơ |
 | Thông tư 21/2019/TT-BYT (thí điểm YHGĐ) | Chưa tìm thấy văn bản bãi bỏ. Bộ Y tế còn viện dẫn trong trả lời tháng 3/2025. **Chưa khẳng định được hiệu lực** | Danh mục kỹ thuật, hồ sơ sức khỏe |
 
 Dự thảo sửa NĐ96, theo tờ trình:
@@ -201,9 +202,9 @@ Tờ trình không nhắc riêng đến YHGĐ hay phòng khám của trường �
 ## 8. Việc cần làm trước
 
 1. ☑ Có giấy phép hoạt động, phòng YHGĐ và giấy tờ nhân sự. Khi soạn hồ sơ, đối chiếu lại số giấy phép, cơ quan cấp, địa chỉ và phạm vi chuyên môn.
-2. ☐ Duyệt [phương án thiết bị và danh mục kỹ thuật](phuong-an-thiet-bi-ky-thuat-yhgd.md).
+2. ☐ Duyệt [phương án thiết bị, khám tại nhà, khám từ xa](phuong-an-thiet-bi-ky-thuat-yhgd.md). Danh mục kỹ thuật chờ thông tư mới.
 3. ☐ Soạn đơn Mẫu 02 và bản kê khai Mẫu 08, gồm khám tại nhà; chuẩn bị hồ sơ công bố khám từ xa.
-4. ☐ Hỏi cơ quan cấp phép: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
+4. ☐ Hỏi cơ quan cấp phép: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; có thể bổ sung phạm vi YHGĐ trước, danh mục kỹ thuật sau hay không.
 5. ☐ Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
 
 ## Nguồn

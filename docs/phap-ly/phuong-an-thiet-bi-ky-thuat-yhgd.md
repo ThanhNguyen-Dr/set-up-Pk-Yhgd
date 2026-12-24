@@ -1,12 +1,12 @@
 # Phương án dự kiến: thiết bị, kỹ thuật, khám tại nhà và khám từ xa của Y học gia đình
 
-Bản dự kiến 3, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
+Bản dự kiến 4, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
 
 > **Đây là đề xuất chuyên môn để bác sỹ phụ trách duyệt.** Pháp luật yêu cầu thiết bị phù hợp danh mục kỹ thuật và phạm vi đăng ký (Nghị định 96/2023, khoản 3 Điều 40), nhưng chưa tìm thấy danh mục thiết bị bắt buộc riêng cho Y học gia đình (YHGĐ).
 
 ## 1. Hướng đề xuất
 
-**Bắt đầu gọn:** đăng ký khám và quản lý ngoại trú tại phòng khám, một nhóm kỹ thuật ít nguy cơ **tại nhà**, và **khám từ xa**. Xét nghiệm, chẩn đoán hình ảnh và thủ thuật chuyên khoa dùng chung với các bộ phận đã có. Kỹ thuật cần thêm nhân lực, phòng hoặc thiết bị thì để giai đoạn 2.
+**Bắt đầu gọn:** khám và quản lý ngoại trú tại phòng khám, **khám tại nhà** và **khám từ xa**. Xét nghiệm, chẩn đoán hình ảnh và thủ thuật chuyên khoa dùng chung với các bộ phận đã có. Danh mục kỹ thuật cụ thể để trống, chờ thông tư (mục 2).
 
 Lý do:
 
@@ -31,6 +31,7 @@ Tra cứu ngày 24/12/2026. "Chưa có" nghĩa là chưa tìm thấy trong các 
 | Điều kiện chung của khám tại nhà | **Đã có** | Luật, khoản 2a Điều 79 |
 | Bán kính khám tại nhà | **Chưa có** | Dưới 10 km là quyết định của dự án |
 | Tiêu chí nhận bệnh, quy trình, số người mỗi lượt khám tại nhà | **Chưa có** | Phòng khám tự ban hành quy trình |
+| Danh mục kỹ thuật, phạm vi hành nghề riêng cho YHGĐ | **Chưa có** | Mới ở mức hội thảo định hướng ngày 16/12/2026, xem mục 2 |
 | Danh mục kỹ thuật tại nhà | **Chưa chắc** | Thông tư 21/2019 có danh mục, nhưng chưa khẳng định được hiệu lực. Danh mục mới nằm trong dự thảo tháng 8/2026 |
 | Danh mục thiết bị tối thiểu riêng cho YHGĐ, túi khám tại nhà | **Chưa có** | Theo nguyên tắc phù hợp danh mục kỹ thuật (Nghị định 96, khoản 3 Điều 40) |
 | Điều kiện và công bố khám từ xa | **Đã có, đang dự thảo sửa** | Nghị định 96 Điều 87; dự thảo ngày 02/11/2026, dự kiến hiệu lực 01/03/2027 |
@@ -39,51 +40,35 @@ Tra cứu ngày 24/12/2026. "Chưa có" nghĩa là chưa tìm thấy trong các 
 | Bệnh án điện tử | **Đã có** | Thông tư 13/2025/TT-BYT. Hạn cho cơ sở ngoài bệnh viện có điều trị ngoại trú: **31/12/2026** |
 | Đơn thuốc điện tử | **Đã có** | Thông tư 26/2025/TT-BYT. Hạn cho cơ sở ngoài bệnh viện: trước 01/01/2026 |
 
-## 2. Danh mục kỹ thuật dự kiến
+## 2. Danh mục kỹ thuật
 
-Cách dùng khi lập hồ sơ:
+**Tạm để trống, theo quyết định của dự án ngày 24/12/2026:** chờ thông tư mới về phạm vi hành nghề YHGĐ.
 
-- Tên và mã chính thức phải lấy từ **Phụ lục 01 Thông tư 23/2024/TT-BYT**, đã sửa đổi bởi Thông tư 25/2026/TT-BYT. Phụ lục 01 dùng đến 31/12/2027, Phụ lục 02 dùng từ 01/01/2028.
-- Bảng dưới dùng tên rút gọn. **Chưa điền mã** vì chưa đọc được phụ lục.
-- Kỹ thuật được xếp theo chuyên khoa phù hợp nhất nhưng có thể thực hiện ở chuyên khoa khác (khoản 3 Điều 1). Trước tiên cần lọc các kỹ thuật phòng khám **đã được phê duyệt**, vì có thể chỉ cần phân công thêm cho YHGĐ. Điểm này cần hỏi cơ quan cấp phép.
+| STT | Mã kỹ thuật | Tên kỹ thuật | Nơi thực hiện | Người thực hiện |
+|---|---|---|---|---|
+| | | *Chờ thông tư* | | |
 
-Cột "TT21" đánh dấu kỹ thuật có trong danh mục tại nhà của Thông tư 21/2019/TT-BYT, theo bản đối chiếu trong dự thảo thông tư thanh toán bảo hiểm y tế năm 2026. Hiệu lực hiện tại của Thông tư 21 chưa khẳng định được.
+### 2.1. Dự thảo và văn bản liên quan đã tìm
 
-### 2.1. Giai đoạn 1: tại phòng khám
+Tra cứu ngày 24/12/2026. **Chưa tìm thấy dự thảo thông tư nào dành riêng cho phạm vi hành nghề YHGĐ.**
 
-| Nhóm | Kỹ thuật, dịch vụ | Người thực hiện dự kiến |
-|---|---|---|
-| Khám và quản lý | Khám YHGĐ mọi lứa tuổi; quản lý tăng huyết áp, đái tháo đường và bệnh mạn tính khác; tư vấn dự phòng, dinh dưỡng, cai thuốc lá; lập hồ sơ sức khỏe cá nhân; chuyển và nhận lại người bệnh | Bác sỹ YHGĐ |
-| Thăm dò tại chỗ | Điện tim thường; đường máu mao mạch; đo SpO2; soi tai; nghiệm pháp đi bộ 6 phút | Bác sỹ, điều dưỡng |
-| Sàng lọc | Thang đo trầm cảm, lo âu; sa sút trí tuệ; nguy cơ té ngã và chức năng sinh hoạt ở người cao tuổi; nguy cơ tim mạch | Bác sỹ, điều dưỡng được đào tạo |
-| Thủ thuật cơ bản | Thay băng, cắt chỉ; băng bó và cầm máu vết thương; khí dung; tiêm thuốc | Điều dưỡng, bác sỹ |
-| Cấp cứu ban đầu | Ép tim, thổi ngạt, bóp bóng; thủ thuật Heimlich; xử trí phản vệ; cố định tạm thời gãy xương | Bác sỹ, điều dưỡng |
+| Văn bản | Thời gian | Tình trạng | Liên quan đến YHGĐ |
+|---|---|---|---|
+| Hội thảo của Cục Quản lý Khám, chữa bệnh và Sở Y tế Vĩnh Long về định hướng tổ chức và phạm vi hành nghề theo nguyên lý YHGĐ | 16/12/2026 | Đang bàn định hướng. Báo không nêu dự thảo hay ngày ban hành | **Trực tiếp.** Sở Y tế Vĩnh Long kiến nghị quy định rõ phạm vi chuyên môn và chuẩn hóa danh mục kỹ thuật |
+| Dự thảo Thông tư sửa đổi Thông tư 32/2023/TT-BYT về phạm vi hành nghề (công văn 3395/BYT-KCB) | 03/6/2025, góp ý trước 06/6/2025 | Chưa xác định được bản này đã ban hành hay chưa | Chưa đọc được tệp dự thảo. Trang đăng và công văn không nhắc YHGĐ |
+| Thông tư 25/2026/TT-BYT, có sửa Thông tư 32/2023 và Thông tư 23/2024 | Phần liên quan hiệu lực 01/7/2026 | **Đã ban hành** | Sửa về kỹ thuật của điều dưỡng, khám sức khỏe, danh mục kỹ thuật. Không thấy nhắc YHGĐ |
+| Dự thảo Thông tư thanh toán bảo hiểm y tế cho YHGĐ, khám tại nhà, từ xa | 04/8/2026 | Dự thảo, đề xuất hiệu lực 01/01/2027 | Có phụ lục kỹ thuật tại nhà, nhưng để thanh toán, không quy định phạm vi hành nghề |
+| Thông tư 32/2023/TT-BYT, Điều 11 | Hiện hành | Đã ban hành | Bác sỹ chuyên khoa theo Phụ lục V và phần chuyên khoa tương ứng của Phụ lục IX. Theo câu hỏi gửi Bộ Y tế tháng 3/2025, danh mục chưa có chuyên khoa YHGĐ |
+| Thông tư 21/2019/TT-BYT | Từ 15/10/2019 | Chưa khẳng định được hiệu lực | Bộ Y tế viện dẫn khi trả lời về phạm vi hành nghề YHGĐ, tháng 3/2025 |
 
-### 2.2. Giai đoạn 1: tại nhà
+### 2.2. Ảnh hưởng của việc chờ
 
-| Kỹ thuật, dịch vụ | TT21 | Người thực hiện dự kiến |
-|---|---|---|
-| Khám bệnh tại nhà | Có | Bác sỹ YHGĐ |
-| Lấy mẫu xét nghiệm | Có | Điều dưỡng, kỹ thuật y |
-| Đường máu mao mạch | Có | Điều dưỡng |
-| Hướng dẫn kỹ thuật tiêm insulin | Có | Điều dưỡng |
-| Chăm sóc vết thương, thay băng cho người bệnh đái tháo đường | Có | Điều dưỡng |
-| Phòng ngừa và xử trí loét do đè ép, thay đổi tư thế | Có | Điều dưỡng |
-| Tập vận động chủ động, thụ động, có trợ giúp; tập đi với khung, nạng, gậy | Có | Người hành nghề có phạm vi phù hợp |
-| Vỗ rung lồng ngực, tập thở cơ hoành, ho có điều khiển | Có | Người hành nghề có phạm vi phù hợp |
-
-### 2.3. Để giai đoạn 2
-
-| Kỹ thuật, dịch vụ | Cần thêm |
-|---|---|
-| Truyền dịch, tiêm truyền tại nhà | Quy trình xử trí phản vệ tại nhà, nhân lực trực |
-| Đặt ống thông dạ dày, ống thông bàng quang tại nhà | Điều dưỡng có kinh nghiệm, quy trình vô khuẩn |
-| Chăm sóc giảm nhẹ, chăm sóc cuối đời tại nhà | Đào tạo, quản lý thuốc giảm đau gây nghiện |
-| Khâu vết thương phần mềm, tiểu phẫu | Phòng thủ thuật hoặc phòng tiểu phẫu |
-| Đo chức năng hô hấp, siêu âm do bác sỹ YHGĐ làm | Thiết bị, chứng nhận phù hợp |
-| Tiêm chủng | Điều kiện và thủ tục riêng về tiêm chủng |
+- Chưa có ngày ban hành, nên **chưa định được ngày nộp** nếu hồ sơ phải kèm danh mục kỹ thuật YHGĐ.
+- Nên hỏi cơ quan cấp phép: có thể bổ sung phạm vi YHGĐ trước, dùng các kỹ thuật phòng khám đã được phê duyệt, rồi bổ sung kỹ thuật sau hay không.
 
 ## 3. Thiết bị dự kiến
+
+*Danh sách tạm tính theo hoạt động khám ngoại trú, khám tại nhà và từ xa; rà lại khi có danh mục kỹ thuật.*
 
 Số lượng tính cho **một phòng khám YHGĐ, một bác sỹ và một điều dưỡng**, thêm một túi khám tại nhà. Đây là giả định, sẽ chỉnh theo nhân lực thực tế.
 
@@ -274,7 +259,7 @@ Danh mục còn các bệnh khác như sốt xuất huyết không có dấu hi�
 
 | Bước | Việc | Phụ thuộc |
 |---|---|---|
-| 1 | Chốt danh mục kỹ thuật, thiết bị; điền mã kỹ thuật | Danh mục đã phê duyệt của phòng khám |
+| 1 | Chốt danh mục kỹ thuật và rà lại thiết bị | **Chờ thông tư mới về phạm vi hành nghề YHGĐ, chưa có ngày** |
 | 2 | Nộp hồ sơ điều chỉnh giấy phép, gồm khám tại nhà | Bước 1 |
 | 3 | Đối chiếu bệnh án điện tử hiện có với mục 6. **Tạm dừng, chưa làm ở thời điểm này** | Có thông tin phần mềm |
 | 4 | Được cho phép YHGĐ: bắt đầu khám tại phòng khám và tại nhà | Tối đa 15 ngày làm việc, hoặc 40 ngày nếu thẩm định thực tế |
@@ -286,12 +271,16 @@ Danh mục còn các bệnh khác như sốt xuất huyết không có dấu hi�
 ## 8. Điểm cần quyết hoặc bổ sung
 
 1. Thông tin phần mềm bệnh án điện tử hiện có, bổ sung sau.
-2. Danh mục kỹ thuật đã được phê duyệt của phòng khám, để lọc phần trùng và điền mã.
+2. Danh mục kỹ thuật YHGĐ: chờ thông tư mới. Danh mục đã được phê duyệt của phòng khám, bổ sung khi có.
 3. Điều dưỡng và kỹ thuật y được phân công cho YHGĐ, và người đi khám tại nhà.
 4. Thu phí: bảo hiểm y tế cho khám tại nhà và từ xa còn chờ thông tư (dự thảo ngày 04/8/2026, đề xuất hiệu lực 01/01/2027), nên giả định ban đầu là người bệnh tự chi trả.
 
 ## Nguồn
 
+- [Hội thảo về YHGĐ ngày 16/12/2026](https://bnews.vn/vinh-long-thuc-day-mo-hinh-bac-si-gia-dinh-nang-chat-y-te-co-so/467321.html) (Bnews)
+- [Hồ sơ xin ý kiến sửa Nghị định 96 và Thông tư 32, công văn 3395/BYT-KCB](https://kcb.vn/du-thao/xin-y-kien-du-thao-nghi-dinh-sua-doi-bo-sung-nghi-dinh-so-96-2023-nd-cp-va-thong-tu-quy-dinh-pham-vi-hanh-nghe-sua-doi-b.html), kèm [tệp dự thảo Thông tư](https://kcb.vn/upload/2005611/20250605/Du_thao_Thong_tu_sua_32_-_xin_y_kien_52949.zip)
+- [Thông tư 25/2026/TT-BYT](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/25-byt.signed.pdf)
+- [Bộ Y tế trả lời về phạm vi hành nghề YHGĐ, 3/2025](https://kinhteyte.vn/pham-vi-hanh-nghe-cua-bac-si-y-hoc-gia-dinh/)
 - [Văn bản hợp nhất 13/2026 về danh mục kỹ thuật](https://luatvietnam.vn/y-te/van-ban-hop-nhat-13-2026-vbhn-tt-byt-2026-ve-danh-muc-ky-thuat-trong-kham-chua-benh-442534-d5.html) (Thông tư 23/2024 và Thông tư 25/2026)
 - [Dự thảo Thông tư thanh toán bảo hiểm y tế, phụ lục đối chiếu Thông tư 21/2019](https://xaydungchinhsach.chinhphu.vn/toan-van-du-thao-thong-tu-quy-dinh-thanh-toan-bao-hiem-y-te-doi-voi-kham-chua-benh-y-hoc-gia-dinh-tai-nha-tu-xa-119260804164624105.htm)
 - [Nghị định 96/2023/NĐ-CP, Điều 87](https://hethongphapluat.com/nghi-dinh-96-2023-nd-cp-huong-dan-luat-kham-benh-chua-benh/dieu-87) và [Điều 82](https://hethongphapluat.com/nghi-dinh-96-2023-nd-cp-huong-dan-luat-kham-benh-chua-benh/dieu-82) (trang tra cứu)
