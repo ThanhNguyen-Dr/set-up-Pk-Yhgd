@@ -20,6 +20,7 @@ Bản 4, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặ
 | G2 | PKĐK đã có giấy phép hoạt động | Đã xác nhận 24/12/2026. Chưa có số giấy phép, cơ quan cấp và phạm vi chi tiết |
 | G3 | Phạm vi được cấp phép chưa gồm YHGĐ | Đã xác nhận 24/12/2026 |
 | G4 | Sở Y tế Hà Nội là cơ quan cấp phép | Suy luận, xem mục 4 |
+| G5 | Có bác sỹ có giấy phép hành nghề (GPHN) chuyên khoa YHGĐ | Người phụ trách dự án báo có, 24/12/2026. Chưa xem bản chụp; chưa rõ bác sỹ làm toàn thời gian và đã đăng ký hành nghề tại PKĐK hay chưa |
 
 **Lưu ý:** chỉ triển khai dịch vụ YHGĐ sau khi có văn bản cho phép bổ sung phạm vi này.
 
@@ -61,7 +62,7 @@ Không thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Đề xuấ
 
 | ☐ | Yêu cầu | Căn cứ | Áp dụng |
 |---|---|---|---|
-| ☐ | Có bác sỹ đạt **một trong ba**: (1) phạm vi hành nghề chuyên khoa YHGĐ; (2) chứng nhận đào tạo, bồi dưỡng YHGĐ tối thiểu 03 tháng; (3) học từng đợt với tổng thời gian tối thiểu 03 tháng | NĐ96 Điều 40 khoản 11 | **YHGĐ, điều kiện quyết định** |
+| ☐ | Có bác sỹ đạt **một trong ba**: (1) phạm vi hành nghề chuyên khoa YHGĐ; (2) chứng nhận đào tạo, bồi dưỡng YHGĐ tối thiểu 03 tháng; (3) học từng đợt với tổng thời gian tối thiểu 03 tháng | NĐ96 Điều 40 khoản 11 | **YHGĐ, điều kiện quyết định.** Đạt theo cách (1) nếu GPHN ghi đúng phạm vi YHGĐ (G5) |
 | ☐ | Người phụ trách bộ phận chuyên môn có giấy phép hành nghề phù hợp và làm toàn thời gian tại cơ sở | NĐ96 Điều 40 khoản 4c | **Người phụ trách bộ phận YHGĐ** |
 | ☐ | Người chịu trách nhiệm chuyên môn kỹ thuật làm toàn thời gian, hành nghề ít nhất 36 tháng, phạm vi phù hợp một chuyên khoa đăng ký | NĐ96 Điều 40 khoản 4b | PKĐK |
 | ☐ | Đủ người hành nghề theo quy mô và danh mục kỹ thuật, phân công đúng phạm vi | NĐ96 Điều 40 khoản 4a, 4d | **YHGĐ** và PKĐK |
@@ -182,7 +183,7 @@ Tờ trình không nhắc riêng đến YHGĐ hay phòng khám của trường �
 ## 8. Việc cần làm trước
 
 1. Lấy bản gốc giấy phép hoạt động và danh mục kỹ thuật của PKĐK: số, cơ quan cấp, địa chỉ, phạm vi chuyên môn.
-2. Chọn bác sỹ phụ trách YHGĐ, kiểm tra giấy phép hành nghề, chứng nhận đào tạo đủ 03 tháng và thời gian làm việc.
+2. Với bác sỹ có GPHN chuyên khoa YHGĐ: kiểm tra phạm vi và thời hạn ghi trên GPHN, thời gian làm việc toàn thời gian tại PKĐK, đăng ký hành nghề tại PKĐK và không trùng giờ với cơ sở khác.
 3. Chọn phòng YHGĐ, đối chiếu diện tích và thiết bị với mục 3.
 4. Hỏi cơ quan cấp phép: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
 5. Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
