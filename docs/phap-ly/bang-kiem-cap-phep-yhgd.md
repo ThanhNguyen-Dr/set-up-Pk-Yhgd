@@ -1,6 +1,6 @@
 # Bảng kiểm điều kiện và hồ sơ cấp phép: Y học gia đình trong phòng khám đa khoa
 
-Bản 9, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
+Bản 10, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
 
 > **Mức độ tin cậy.** Nội dung điều khoản được đọc qua công cụ tóm tắt trang web, chưa đối chiếu từng chữ với bản có chữ ký. Trước khi nộp hồ sơ, cần đối chiếu bản gốc và hỏi bộ phận một cửa của Sở Y tế Hà Nội. Chỗ là suy luận được ghi rõ "suy luận".
 
@@ -184,7 +184,7 @@ Thông tư 46/2026/TT-BYT ngày 15/11/2026 áp dụng cho cơ sở đã được
 |---|---|---|
 | Nghị định sửa đổi NĐ96 | Dự thảo, dự kiến trình Chính phủ tháng 12/2026, hiệu lực 01/03/2027. Chưa thấy bản ban hành | Xem danh sách dưới |
 | Thông tư thanh toán bảo hiểm y tế cho YHGĐ, khám tại nhà, từ xa | Dự thảo đăng 04/8/2026, đề xuất hiệu lực 01/01/2027. Chưa thấy bản ban hành | Khả năng thu bảo hiểm y tế cho YHGĐ |
-| Thông tư về phạm vi hành nghề YHGĐ | **Chưa tìm thấy dự thảo.** Dự thảo sửa Thông tư 32/2023 (bản 23/5/2025) không có YHGĐ. Mới có hội thảo định hướng của Bộ Y tế ngày 16/12/2026 | Danh mục kỹ thuật, ngày nộp hồ sơ |
+| Thông tư về phạm vi hành nghề YHGĐ | **Chưa có dự thảo** (tra cứu ngày 24/12/2026). Dự thảo sửa Thông tư 32/2023 (bản 23/5/2025) không có YHGĐ. Mới có hội thảo định hướng của Bộ Y tế ngày 16/12/2026 | Danh mục kỹ thuật, ngày nộp hồ sơ |
 | Thông tư 21/2019/TT-BYT (thí điểm YHGĐ) | Chưa tìm thấy văn bản bãi bỏ. Bộ Y tế còn viện dẫn trong trả lời tháng 3/2025. **Chưa khẳng định được hiệu lực** | Danh mục kỹ thuật, hồ sơ sức khỏe |
 
 Dự thảo sửa NĐ96, theo tờ trình:

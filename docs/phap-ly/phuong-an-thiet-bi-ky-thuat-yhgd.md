@@ -1,6 +1,6 @@
 # Phương án dự kiến: thiết bị, kỹ thuật, khám tại nhà và khám từ xa của Y học gia đình
 
-Bản dự kiến 5, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
+Bản dự kiến 6, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
 
 > **Đây là đề xuất chuyên môn để bác sỹ phụ trách duyệt.** Pháp luật yêu cầu thiết bị phù hợp danh mục kỹ thuật và phạm vi đăng ký (Nghị định 96/2023, khoản 3 Điều 40), nhưng chưa tìm thấy danh mục thiết bị bắt buộc riêng cho Y học gia đình (YHGĐ).
 
@@ -42,11 +42,11 @@ Tra cứu ngày 24/12/2026. "Chưa có" nghĩa là chưa tìm thấy trong các 
 
 ## 2. Danh mục kỹ thuật
 
-**Tạm để trống, theo quyết định của dự án ngày 24/12/2026:** chờ thông tư mới về phạm vi hành nghề YHGĐ.
+**Chưa có dự thảo** (tra cứu ngày 24/12/2026). Danh mục để trống theo quyết định của dự án, chờ thông tư mới về phạm vi hành nghề YHGĐ.
 
 | STT | Mã kỹ thuật | Tên kỹ thuật | Nơi thực hiện | Người thực hiện |
 |---|---|---|---|---|
-| | | *Chờ thông tư* | | |
+| | | *Chưa có dự thảo* | | |
 
 ### 2.1. Dự thảo và văn bản liên quan đã tìm
 
