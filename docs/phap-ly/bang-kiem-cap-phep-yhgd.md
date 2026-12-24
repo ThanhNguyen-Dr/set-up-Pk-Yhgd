@@ -1,6 +1,6 @@
 # Bảng kiểm điều kiện và hồ sơ cấp phép: Y học gia đình trong phòng khám đa khoa
 
-Bản 4, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
+Bản 5, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) Đại học Y Dược (Hà Nội; lễ khai trương tổ chức tại 2B Phạm Văn Đồng, Cầu Giấy, cần xác nhận đây cũng là địa chỉ khám bệnh), do Trung tâm Y khoa đại học, Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) vận hành.
 
 > **Mức độ tin cậy.** Nội dung điều khoản được đọc qua công cụ tóm tắt trang web, chưa đối chiếu từng chữ với bản có chữ ký. Trước khi nộp hồ sơ, cần đối chiếu bản gốc và hỏi bộ phận một cửa của Sở Y tế Hà Nội. Chỗ là suy luận được ghi rõ "suy luận".
 
@@ -28,6 +28,8 @@ Bản 4, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặ
 
 ## 3. Bảng kiểm điều kiện
 
+Ký hiệu: ☑ là đã có, theo xác nhận của người phụ trách dự án ngày 24/12/2026, chưa đối chiếu bản chụp; ☐ là còn phải kiểm tra hoặc chuẩn bị.
+
 NĐ96 là Nghị định 96/2023/NĐ-CP. Mục "PKĐK" là điều kiện của cả phòng khám, mục "YHGĐ" là điều kiện của bộ phận YHGĐ. Khi điều chỉnh, tập trung vào mục YHGĐ và rà lại phần PKĐK còn duy trì.
 
 ### 3.1. Cơ sở vật chất
@@ -36,7 +38,7 @@ NĐ96 là Nghị định 96/2023/NĐ-CP. Mục "PKĐK" là điều kiện của 
 |---|---|---|---|
 | ☐ | Địa điểm cố định; an toàn chịu lực, phòng cháy chữa cháy (PCCC), kiểm soát nhiễm khuẩn, môi trường; đủ điện, nước | NĐ96 Điều 40 khoản 2a | PKĐK |
 | ☐ | Biển hiệu, sơ đồ và biển chỉ dẫn đến các phòng, bộ phận | NĐ96 Điều 40 khoản 2b | PKĐK, thêm chỉ dẫn YHGĐ |
-| ☐ | Phòng khám chuyên khoa tối thiểu 10 m² | NĐ96 Điều 42 khoản 2a | **YHGĐ** (suy luận: áp dụng như phòng chuyên khoa của PKĐK) |
+| ☑ | Phòng khám chuyên khoa tối thiểu 10 m² | NĐ96 Điều 42 khoản 2a | **YHGĐ** (suy luận: áp dụng như phòng chuyên khoa của PKĐK) |
 | ☐ | Phòng kỹ thuật, thủ thuật tối thiểu 10 m²; 20 m² nếu có vận động trị liệu | NĐ96 Điều 42 khoản 2a | Khi có thủ thuật |
 | ☐ | Phòng cấp cứu tối thiểu 12 m² | NĐ96 Điều 42 khoản 2a | PKĐK |
 | ☐ | Phòng lưu tối thiểu 15 m², ít nhất 2 giường; từ 3 giường thì tối thiểu 5 m² mỗi giường | NĐ96 Điều 42 khoản 2a | PKĐK |
@@ -56,7 +58,9 @@ NĐ96 không thấy có diện tích tối thiểu riêng cho cơ sở YHGĐ.
 | ☐ | Hộp cấp cứu phản vệ và đủ thuốc cấp cứu chuyên khoa | NĐ96 Điều 42 khoản 3 | **YHGĐ** và PKĐK |
 | ☐ | Thiết bị bức xạ: giấy phép, người phụ trách an toàn, liều kế cá nhân | NĐ96 Điều 40 khoản 2a; Thông tư 46/2026, Phụ lục Mục I | PKĐK có X-quang |
 
-Không thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Đề xuất chuyên môn, **không phải yêu cầu pháp lý**: huyết áp kế người lớn và trẻ em, ống nghe, nhiệt kế, SpO2, cân và thước đo, đèn soi tai và đáy mắt, máy đo đường huyết, máy điện tim, bộ sàng lọc sức khỏe tâm thần, túi khám tại nhà.
+Phương án dự kiến: [thiết bị và danh mục kỹ thuật YHGĐ](phuong-an-thiet-bi-ky-thuat-yhgd.md).
+
+Không thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Danh sách trong phương án là đề xuất chuyên môn, không phải yêu cầu pháp lý.
 
 ### 3.3. Nhân sự
 
@@ -93,17 +97,18 @@ Theo Điều 51 Luật KBCB và Điều 67 NĐ96, Bộ Y tế cấp phép cho c�
 Căn cứ: khoản 2 Điều 64 NĐ96.
 
 - ☐ Đơn đề nghị, Mẫu 02 Phụ lục II
-- ☐ Bản gốc giấy phép hoạt động
+- ☑ Bản gốc giấy phép hoạt động
 - ☐ Bản kê khai cơ sở vật chất, thiết bị, tổ chức, nhân sự (Mẫu 08) kèm tài liệu chứng minh phần thay đổi
 
 Tài liệu chứng minh nên chuẩn bị (suy luận từ điều kiện ở mục 3):
 
-- ☐ Giấy phép hành nghề và văn bằng hoặc chứng nhận YHGĐ của bác sỹ
-- ☐ Giấy xác nhận quá trình hành nghề
-- ☐ Quyết định phân công người phụ trách bộ phận YHGĐ, hợp đồng, lịch làm việc
-- ☐ Danh sách đăng ký hành nghề cập nhật
-- ☐ Mặt bằng có diện tích phòng YHGĐ và danh sách thiết bị
-- ☐ Danh mục kỹ thuật YHGĐ đề xuất, gồm dịch vụ tại nhà nếu làm ngay
+- ☑ Giấy phép hành nghề và văn bằng hoặc chứng nhận YHGĐ của bác sỹ
+- ☑ Giấy xác nhận quá trình hành nghề
+- ☑ Quyết định phân công người phụ trách bộ phận YHGĐ, hợp đồng, lịch làm việc
+- ☑ Danh sách đăng ký hành nghề cập nhật
+- ☑ Mặt bằng có diện tích phòng YHGĐ, tối thiểu 10 m²
+- ☐ Danh sách thiết bị YHGĐ: đã có [phương án dự kiến](phuong-an-thiet-bi-ky-thuat-yhgd.md), chờ duyệt
+- ☐ Danh mục kỹ thuật YHGĐ đề xuất, gồm dịch vụ tại nhà: đã có [phương án dự kiến](phuong-an-thiet-bi-ky-thuat-yhgd.md), chờ duyệt
 
 ### 5B. Hồ sơ cấp mới PKĐK, có thẩm định YHGĐ (chỉ để tham khảo)
 
@@ -182,11 +187,11 @@ Tờ trình không nhắc riêng đến YHGĐ hay phòng khám của trường �
 
 ## 8. Việc cần làm trước
 
-1. Lấy bản gốc giấy phép hoạt động và danh mục kỹ thuật của PKĐK: số, cơ quan cấp, địa chỉ, phạm vi chuyên môn.
-2. Chuẩn bị bản sao GPHN, giấy xác nhận quá trình hành nghề và quyết định phân công bác sỹ phụ trách bộ phận YHGĐ.
-3. Chọn phòng YHGĐ, đối chiếu diện tích và thiết bị với mục 3.
-4. Hỏi cơ quan cấp phép: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
-5. Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
+1. ☑ Có giấy phép hoạt động, phòng YHGĐ và giấy tờ nhân sự. Khi soạn hồ sơ, đối chiếu lại số giấy phép, cơ quan cấp, địa chỉ và phạm vi chuyên môn.
+2. ☐ Duyệt [phương án thiết bị và danh mục kỹ thuật](phuong-an-thiet-bi-ky-thuat-yhgd.md).
+3. ☐ Soạn đơn Mẫu 02 và bản kê khai Mẫu 08.
+4. ☐ Hỏi cơ quan cấp phép: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
+5. ☐ Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
 
 ## Nguồn
 
