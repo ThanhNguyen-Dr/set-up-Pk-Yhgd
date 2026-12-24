@@ -1,6 +1,6 @@
 # Bảng kiểm điều kiện và hồ sơ cấp phép: Y học gia đình trong phòng khám đa khoa
 
-Bản 1, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) trực thuộc trường đại học y dược tại Hà Nội.
+Bản 2, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặt trong phòng khám đa khoa (PKĐK) trực thuộc trường đại học y dược tại Hà Nội. PKĐK **chưa có giấy phép hoạt động**, nên làm thủ tục **cấp mới**.
 
 > **Mức độ tin cậy.** Nội dung điều khoản được đọc qua công cụ tóm tắt trang web, chưa đối chiếu từng chữ với bản có chữ ký. Trước khi nộp hồ sơ, cần đối chiếu bản gốc và hỏi bộ phận một cửa của Sở Y tế Hà Nội. Chỗ là suy luận được ghi rõ "suy luận".
 
@@ -8,24 +8,22 @@ Bản 1, tra cứu ngày 24/12/2026. Mô hình: Y học gia đình (YHGĐ) đặ
 
 1. PKĐK được làm YHGĐ mà không cần lập cơ sở riêng. Khoản 1 Điều 81 Luật Khám bệnh, chữa bệnh (KBCB) cho phép cả cơ sở YHGĐ lẫn cơ sở khác **có phạm vi chuyên môn về YHGĐ** thực hiện.
 2. Điều kiện riêng của YHGĐ là về bác sỹ: có phạm vi hành nghề chuyên khoa YHGĐ, hoặc có chứng nhận đào tạo YHGĐ tổng cộng tối thiểu 03 tháng (khoản 11 Điều 40 Nghị định 96/2023).
-3. PKĐK **đã có** giấy phép hoạt động thì làm thủ tục **điều chỉnh**. PKĐK **chưa có** thì đề nghị thẩm định YHGĐ cùng lúc với **cấp mới** (khoản 11 Điều 40).
+3. PKĐK chưa có giấy phép nên phải **cấp mới cho cả phòng khám**, và đề nghị thẩm định YHGĐ **trong cùng hồ sơ** (khoản 11 Điều 40). Vì vậy mọi mục "PKĐK" ở phần 3 đều phải đạt trước khi thẩm định, không chỉ phần YHGĐ.
 4. Nghị định sửa đổi Nghị định 96 **chưa thấy ban hành** tính đến 24/12/2026. Bản dự thảo ngày 02/11/2026 dự kiến có hiệu lực từ 01/03/2027.
-5. Từ **01/01/2027**, PKĐK còn phải đạt tiêu chuẩn chất lượng cơ bản theo Thông tư 46/2026/TT-BYT.
+5. Từ **01/01/2027**, sau khi được cấp phép, PKĐK còn phải đạt tiêu chuẩn chất lượng cơ bản theo Thông tư 46/2026/TT-BYT.
 
 ## 2. Giả định cần xác nhận
 
 | # | Giả định đang dùng | Nếu khác thì thay đổi gì |
 |---|---|---|
 | G1 | Trường là Trường Đại học Y Dược, Đại học Quốc gia Hà Nội (ĐHQGHN) | Cơ quan chủ quản, có thể cả cơ quan cấp phép |
-| G2 | Phòng khám là PKĐK Đại học Y Dược, do Trung tâm Y khoa đại học vận hành, khai trương 21/10/2026 và đã có giấy phép | Nếu là phòng khám mới: chuyển sang cấp mới (mục 5B) |
-| G3 | Phạm vi chuyên môn hiện chưa có YHGĐ | Nếu đã có: không cần điều chỉnh để bổ sung YHGĐ |
+| G2 | Đây là phòng khám mới, khác PKĐK Đại học Y Dược do Trung tâm Y khoa đại học của trường khai trương ngày 21/10/2026 | Nếu là cùng phòng khám: kiểm tra lại giấy phép, vì báo chí viết nơi này hoạt động "theo phạm vi chuyên môn được cấp phép" [9][10] |
+| G3 | Phòng khám đặt ở địa điểm riêng, cần giấy phép riêng | Nếu là bộ phận trong cùng địa điểm với cơ sở đã có giấy phép: có thể chỉ cần điều chỉnh (mục 5B) |
 | G4 | Sở Y tế Hà Nội là cơ quan cấp phép | Xem mục 4 |
-
-Báo chí nêu phòng khám ở G2 có 8 chuyên khoa (Nội, Nhi, Tai Mũi Họng, Răng Hàm Mặt, Da liễu, Y học thể thao, Dinh dưỡng, Y học cổ truyền), cùng Chẩn đoán hình ảnh và Xét nghiệm. Các bài đọc được không nhắc YHGĐ và không nêu số giấy phép [9][10].
 
 ## 3. Bảng kiểm điều kiện
 
-NĐ96 là Nghị định 96/2023/NĐ-CP. Mục "PKĐK" là điều kiện của cả phòng khám; nếu phòng khám đã được cấp phép thì chỉ cần rà lại xem còn duy trì.
+NĐ96 là Nghị định 96/2023/NĐ-CP. Mục "PKĐK" là điều kiện của cả phòng khám, mục "YHGĐ" là điều kiện của bộ phận YHGĐ. Cấp mới thì phải đạt cả hai.
 
 ### 3.1. Cơ sở vật chất
 
@@ -39,7 +37,7 @@ NĐ96 là Nghị định 96/2023/NĐ-CP. Mục "PKĐK" là điều kiện của 
 | ☐ | Phòng lưu tối thiểu 15 m², ít nhất 2 giường; từ 3 giường thì tối thiểu 5 m² mỗi giường | NĐ96 Điều 42 khoản 2a | PKĐK |
 | ☐ | Phòng tiểu phẫu | NĐ96 Điều 42 khoản 1 | Khi có tiểu phẫu |
 | ☐ | Khu tiệt khuẩn dụng cụ, hoặc hợp đồng tiệt khuẩn với cơ sở khác | NĐ96 Điều 42 khoản 2b | PKĐK |
-| ☐ | Hồ sơ PCCC của tòa nhà. Bài tra cứu nêu cơ sở y tế từ 2 tầng hoặc từ 50 m² sàn thuộc diện quản lý | Phụ lục I Nghị định 105/2025, đã sửa bởi Nghị định 347/2026 từ 15/9/2026 | PKĐK; hỏi lại nếu cải tạo phòng. **Chưa kiểm tra ngưỡng sau sửa đổi** |
+| ☐ | Hồ sơ PCCC của tòa nhà. Bài tra cứu nêu cơ sở y tế từ 2 tầng hoặc từ 50 m² sàn thuộc diện quản lý | Phụ lục I Nghị định 105/2025, đã sửa bởi Nghị định 347/2026 từ 15/9/2026 | PKĐK; làm rõ trước khi thuê hoặc cải tạo. **Chưa kiểm tra ngưỡng sau sửa đổi** |
 
 NĐ96 không thấy có diện tích tối thiểu riêng cho cơ sở YHGĐ.
 
@@ -81,40 +79,45 @@ Không thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Đề xuấ
 
 Theo Điều 51 Luật KBCB và Điều 67 NĐ96, Bộ Y tế cấp phép cho cơ sở trực thuộc Bộ Y tế. Cơ quan y tế cấp tỉnh cấp phép cho các cơ sở khác trên địa bàn, trừ cơ sở của Bộ Quốc phòng và Bộ Công an.
 
-**Suy luận:** trường thuộc ĐHQGHN không trực thuộc Bộ Y tế, nên cơ quan cấp phép là Sở Y tế Hà Nội. Chưa tìm được văn bản nói đích danh phòng khám của trường đại học. Cách kiểm tra nhanh nhất là xem cơ quan ký trên giấy phép hiện có.
+**Suy luận:** trường thuộc ĐHQGHN không trực thuộc Bộ Y tế, nên cơ quan cấp phép là Sở Y tế Hà Nội. Chưa tìm được văn bản nói đích danh phòng khám của trường đại học. Nên hỏi Sở Y tế Hà Nội xác nhận trước khi nộp.
 
 ## 5. Bảng kiểm hồ sơ
 
-### 5A. Đã có giấy phép: điều chỉnh để bổ sung phạm vi YHGĐ (đang giả định)
-
-| ☐ | Giấy tờ | Căn cứ |
-|---|---|---|
-| ☐ | Đơn đề nghị, Mẫu 02 Phụ lục II | NĐ96 Điều 64 khoản 2 |
-| ☐ | Bản gốc giấy phép hoạt động | NĐ96 Điều 64 khoản 2 |
-| ☐ | Bản kê khai cơ sở vật chất, thiết bị, tổ chức, nhân sự (Mẫu 08) kèm tài liệu chứng minh phần thay đổi | NĐ96 Điều 64 khoản 2 |
-
-Nên chuẩn bị kèm trong tài liệu chứng minh (suy luận từ điều kiện ở mục 3):
-
-- ☐ Giấy phép hành nghề và văn bằng, chứng nhận YHGĐ của bác sỹ
-- ☐ Quyết định phân công người phụ trách bộ phận YHGĐ, hợp đồng, lịch làm việc
-- ☐ Giấy xác nhận quá trình hành nghề
-- ☐ Danh sách đăng ký hành nghề cập nhật
-- ☐ Danh mục kỹ thuật YHGĐ đề xuất
-- ☐ Sơ đồ mặt bằng, diện tích phòng YHGĐ, danh sách thiết bị
-
-### 5B. Chưa có giấy phép: cấp mới PKĐK, đề nghị thẩm định YHGĐ cùng lúc
+### 5A. Hồ sơ cấp mới PKĐK, có thẩm định YHGĐ (áp dụng)
 
 Căn cứ: khoản 1 Điều 60 NĐ96.
 
-- ☐ Đơn đề nghị, Mẫu 02 Phụ lục II
-- ☐ Quyết định thành lập hoặc giấy tờ tương ứng với loại hình cơ sở
-- ☐ Giấy phép hành nghề và giấy xác nhận quá trình hành nghề (Mẫu 11) của người chịu trách nhiệm chuyên môn và người phụ trách từng bộ phận
-- ☐ Bản kê khai cơ sở vật chất, thiết bị, nhân sự (Mẫu 08) kèm giấy tờ chứng minh
-- ☐ Danh sách người hành nghề (Mẫu 01)
-- ☐ Văn bản quy định chức năng, nhiệm vụ, cơ cấu tổ chức hoặc điều lệ (Mẫu 03)
-- ☐ Danh mục kỹ thuật đề xuất
+| ☐ | Giấy tờ | Ghi chú cho mô hình này |
+|---|---|---|
+| ☐ | Đơn đề nghị, Mẫu 02 Phụ lục II | Ghi rõ hình thức PKĐK và đề nghị thẩm định dịch vụ YHGĐ |
+| ☐ | Quyết định thành lập hoặc giấy tờ tương ứng với loại hình cơ sở | Trường công lập: quyết định của cấp có thẩm quyền. Cần hỏi trường ai có quyền ký |
+| ☐ | Giấy phép hành nghề và giấy xác nhận quá trình hành nghề (Mẫu 11) | Của người chịu trách nhiệm chuyên môn và người phụ trách **từng** bộ phận, kể cả YHGĐ. Không phải nộp nếu dữ liệu đã kết nối trên hệ thống |
+| ☐ | Bản kê khai cơ sở vật chất, thiết bị, nhân sự (Mẫu 08) kèm giấy tờ chứng minh | Kèm mặt bằng có diện tích, danh sách thiết bị, chứng nhận YHGĐ của bác sỹ |
+| ☐ | Danh sách người hành nghề (Mẫu 01) | Ghi thời gian làm việc, tránh trùng với cơ sở khác |
+| ☐ | Văn bản quy định chức năng, nhiệm vụ, cơ cấu tổ chức hoặc điều lệ (Mẫu 03) | Có bộ phận YHGĐ trong cơ cấu |
+| ☐ | Danh mục kỹ thuật đề xuất | Gồm kỹ thuật YHGĐ và dịch vụ tại nhà nếu làm ngay |
 
-### 5C. Thời hạn và phí
+Cột ghi chú là gợi ý chuẩn bị, trừ phần miễn nộp khi dữ liệu đã kết nối (Điều 60).
+
+### 5B. Dự phòng: điều chỉnh giấy phép đã có để bổ sung YHGĐ
+
+Dùng khi G2 hoặc G3 không đúng, hoặc khi PKĐK được cấp phép trước rồi mới thêm YHGĐ. Căn cứ: khoản 2 Điều 64 NĐ96.
+
+- ☐ Đơn đề nghị, Mẫu 02 Phụ lục II
+- ☐ Bản gốc giấy phép hoạt động
+- ☐ Bản kê khai (Mẫu 08) kèm tài liệu chứng minh phần thay đổi
+
+### 5C. Trình tự, thời hạn và phí
+
+Trình tự cấp mới theo Điều 61 NĐ96:
+
+1. ☐ Nộp 01 bộ hồ sơ và phí, nhận phiếu tiếp nhận.
+2. ☐ Bổ sung hồ sơ nếu cơ quan cấp phép yêu cầu.
+3. ☐ Đón đoàn thẩm định tại phòng khám, ký biên bản.
+4. ☐ Khắc phục tồn tại nếu có, gửi văn bản báo cáo đã khắc phục.
+5. ☐ Nhận giấy phép hoạt động và quyết định danh mục kỹ thuật. Chỉ khám bệnh sau bước này.
+
+Hồ sơ đủ và không phải khắc phục thì mất tối đa 40 ngày thẩm định, cộng 10 ngày làm việc, tức **khoảng hai tháng** từ ngày trên phiếu tiếp nhận.
 
 Nghị quyết 21/2026/NQ-CP rút ngắn thời hạn của NĐ96, hiệu lực từ 29/4/2026 đến 01/01/2028 (hoặc đến khi có văn bản mới thay thế).
 
@@ -162,14 +165,17 @@ Dự thảo sửa NĐ96, theo tờ trình:
 
 Tờ trình không nhắc riêng đến YHGĐ hay phòng khám của trường đại học. Chưa đọc được toàn văn dự thảo nghị định.
 
-**Khuyến nghị:** nếu có bác sỹ đạt điều kiện, chuẩn bị hồ sơ theo quy định hiện hành ngay, không chờ nghị định mới. Kiểm tra lại mẫu đơn vào cuối tháng 02/2027 nếu lúc đó chưa nộp.
+**Khuyến nghị:** chuẩn bị theo quy định hiện hành, không chờ nghị định mới. Hồ sơ nộp từ tháng 01/2027 có thể còn đang giải quyết vào ngày 01/03/2027. Chưa rõ dự thảo xử lý hồ sơ nộp dở dang thế nào, nên cần xem điều khoản chuyển tiếp khi nghị định ban hành và kiểm tra lại mẫu đơn trước ngày nộp.
 
 ## 8. Việc cần làm trước
 
-1. Lấy bản chụp giấy phép hoạt động và danh mục kỹ thuật của PKĐK: xác nhận G1 đến G4.
-2. Chọn bác sỹ phụ trách YHGĐ và kiểm tra giấy phép hành nghề, chứng nhận 03 tháng, thời gian làm việc.
-3. Hỏi Sở Y tế Hà Nội ba điểm: việc bổ sung YHGĐ có cần thẩm định thực tế không; giảng viên kiêm nhiệm có được tính đáp ứng "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
-4. Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
+1. Xác nhận G1 đến G3: tên trường, địa điểm, quan hệ với PKĐK đã khai trương 21/10/2026.
+2. Chốt quyết định thành lập phòng khám và người chịu trách nhiệm chuyên môn (toàn thời gian, đủ 36 tháng hành nghề).
+3. Chốt ít nhất 3 chuyên khoa, trong đó 2 trong 4 khoa nội, ngoại, sản, nhi, cùng xét nghiệm và chẩn đoán hình ảnh. Không nên tính YHGĐ vào số 3 chuyên khoa khi chưa hỏi Sở Y tế.
+4. Chọn bác sỹ phụ trách YHGĐ, kiểm tra chứng nhận đào tạo và thời gian làm việc.
+5. Đối chiếu mặt bằng với mục 3.1 trước khi thuê hoặc cải tạo.
+6. Hỏi Sở Y tế Hà Nội: thẩm quyền cấp phép; giảng viên kiêm nhiệm có được tính "toàn thời gian" không; danh mục kỹ thuật YHGĐ lập theo văn bản nào.
+7. Đối chiếu các điều khoản trong bảng này với bản có chữ ký.
 
 ## Nguồn
 
