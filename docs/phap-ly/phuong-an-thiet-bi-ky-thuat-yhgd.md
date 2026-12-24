@@ -1,6 +1,6 @@
 # Phương án dự kiến: thiết bị, kỹ thuật, khám tại nhà và khám từ xa của Y học gia đình
 
-Bản dự kiến 4, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
+Bản dự kiến 5, ngày 24/12/2026, dùng cho hồ sơ điều chỉnh giấy phép của Phòng khám đa khoa Đại học Y Dược. Xem [bảng kiểm cấp phép](bang-kiem-cap-phep-yhgd.md).
 
 > **Đây là đề xuất chuyên môn để bác sỹ phụ trách duyệt.** Pháp luật yêu cầu thiết bị phù hợp danh mục kỹ thuật và phạm vi đăng ký (Nghị định 96/2023, khoản 3 Điều 40), nhưng chưa tìm thấy danh mục thiết bị bắt buộc riêng cho Y học gia đình (YHGĐ).
 
@@ -55,7 +55,8 @@ Tra cứu ngày 24/12/2026. **Chưa tìm thấy dự thảo thông tư nào dàn
 | Văn bản | Thời gian | Tình trạng | Liên quan đến YHGĐ |
 |---|---|---|---|
 | Hội thảo của Cục Quản lý Khám, chữa bệnh và Sở Y tế Vĩnh Long về định hướng tổ chức và phạm vi hành nghề theo nguyên lý YHGĐ | 16/12/2026 | Đang bàn định hướng. Báo không nêu dự thảo hay ngày ban hành | **Trực tiếp.** Sở Y tế Vĩnh Long kiến nghị quy định rõ phạm vi chuyên môn và chuẩn hóa danh mục kỹ thuật |
-| Dự thảo Thông tư sửa đổi Thông tư 32/2023/TT-BYT về phạm vi hành nghề (công văn 3395/BYT-KCB) | 03/6/2025, góp ý trước 06/6/2025 | Chưa xác định được bản này đã ban hành hay chưa | Chưa đọc được tệp dự thảo. Trang đăng và công văn không nhắc YHGĐ |
+| Dự thảo Thông tư sửa đổi Thông tư 32/2023/TT-BYT về phạm vi hành nghề (công văn 3395/BYT-KCB) | 03/6/2025, góp ý trước 06/6/2025 | Chưa xác định được bản này đã ban hành hay chưa | **Không có YHGĐ.** Đã đọc tệp dự thảo ghi ngày 23/5/2025: Phụ lục IX (bác sỹ chuyên khoa) chỉ bổ sung Di truyền, Miễn dịch, Mô phôi, Mô phôi thai học, Lão khoa |
+| Bản so sánh sửa Nghị định 96/2023, gửi kèm công văn 3395/BYT-KCB | 23/5/2025 | Tài liệu xin ý kiến; bản dự thảo mới hơn ghi ngày 02/11/2026 | Không đề xuất sửa khoản 11 Điều 40: bác sỹ đáp ứng một trong ba điều kiện (phạm vi chuyên khoa YHGĐ, hoặc một trong hai dạng giấy chứng nhận đào tạo tối thiểu 03 tháng) |
 | Thông tư 25/2026/TT-BYT, có sửa Thông tư 32/2023 và Thông tư 23/2024 | Phần liên quan hiệu lực 01/7/2026 | **Đã ban hành** | Sửa về kỹ thuật của điều dưỡng, khám sức khỏe, danh mục kỹ thuật. Không thấy nhắc YHGĐ |
 | Dự thảo Thông tư thanh toán bảo hiểm y tế cho YHGĐ, khám tại nhà, từ xa | 04/8/2026 | Dự thảo, đề xuất hiệu lực 01/01/2027 | Có phụ lục kỹ thuật tại nhà, nhưng để thanh toán, không quy định phạm vi hành nghề |
 | Thông tư 32/2023/TT-BYT, Điều 11 | Hiện hành | Đã ban hành | Bác sỹ chuyên khoa theo Phụ lục V và phần chuyên khoa tương ứng của Phụ lục IX. Theo câu hỏi gửi Bộ Y tế tháng 3/2025, danh mục chưa có chuyên khoa YHGĐ |
