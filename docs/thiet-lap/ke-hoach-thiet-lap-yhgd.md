@@ -1,14 +1,14 @@
 # Kế hoạch thiết lập Y học gia đình: phòng, thiết bị, nhân sự, tiến độ, chi phí
 
-Bản 1, ngày 25/12/2026. Áp dụng cho bộ phận Y học gia đình (YHGĐ) đặt trong Phòng khám đa khoa (PKĐK) Đại học Y Dược, Đại học Quốc gia Hà Nội. Điều kiện cấp phép nằm ở [bảng kiểm cấp phép](../phap-ly/bang-kiem-cap-phep-yhgd.md); danh sách thiết bị chi tiết, khám tại nhà và khám từ xa nằm ở [phương án thiết bị](../phap-ly/phuong-an-thiet-bi-ky-thuat-yhgd.md).
+Bản 2, ngày 27/12/2026 (ngân sách 250 triệu đồng, phòng 12 m²). Áp dụng cho bộ phận Y học gia đình (YHGĐ) đặt trong Phòng khám đa khoa (PKĐK) Đại học Y Dược, Đại học Quốc gia Hà Nội. Điều kiện cấp phép nằm ở [bảng kiểm cấp phép](../phap-ly/bang-kiem-cap-phep-yhgd.md); danh sách thiết bị chi tiết, khám tại nhà và khám từ xa nằm ở [phương án thiết bị](../phap-ly/phuong-an-thiet-bi-ky-thuat-yhgd.md).
 
 > **Mức độ tin cậy.** Các điều khoản được đọc qua công cụ tóm tắt trang web, cần đối chiếu bản gốc trước khi nộp hồ sơ hoặc mua sắm. Chi phí là ước tính để lập ngân sách, không phải báo giá.
 
 ## 1. Tóm tắt
 
-- **Phòng:** dùng phòng YHGĐ đã có, tối thiểu 10 m². Các khu còn lại dùng chung với PKĐK.
+- **Phòng:** dùng phòng YHGĐ 12 m² đã có, đạt mức tối thiểu 10 m². Các khu còn lại dùng chung với PKĐK.
 - **Nhân sự khởi đầu:** 1 bác sỹ YHGĐ toàn thời gian (đã có) và 1 điều dưỡng. Thêm điều dưỡng thứ hai khi có lượt chăm sóc tại nhà do điều dưỡng đi một mình.
-- **Chi phí một lần:** khoảng **67 đến 260 triệu đồng**, chưa gồm lương, phần mềm bệnh án và thiết bị dùng chung.
+- **Chi phí một lần:** dự toán khoảng **176 triệu đồng** kể cả dự phòng, trong ngân sách **250 triệu đồng**. Còn khoảng 74 triệu để dành, đủ mua máy điện tim 6 kênh nếu không dùng chung được (mục 7.1). Chưa gồm lương và phần mềm bệnh án.
 - **Thời gian:** nếu nộp hồ sơ ngày 01/02/2027, sớm nhất khoảng **đầu tháng 3/2027** được khám. Mốc này chỉ đạt được khi cơ quan cấp phép cho bổ sung YHGĐ mà chưa cần danh mục kỹ thuật riêng (mục 6).
 
 ## 2. Giả định
@@ -18,9 +18,9 @@ Bản 1, ngày 25/12/2026. Áp dụng cho bộ phận Y học gia đình (YHGĐ)
 | A1 | YHGĐ nằm trong PKĐK Đại học Y Dược, tại Hà Nội | Đã xác nhận | |
 | A2 | Có phòng YHGĐ, bác sỹ YHGĐ toàn thời gian, giấy phép hoạt động | Đã xác nhận 24/12/2026, chưa xem bản chụp | |
 | A3 | Có khám tại nhà (dưới 10 km) và khám từ xa | Đã quyết định 24/12/2026 | |
-| A4 | Diện tích phòng thực tế | **Giả định** từ 10 m² trở lên | Bố trí ở mục 3 |
+| A4 | Phòng YHGĐ 12 m² | Đã xác nhận 27/12/2026. Kích thước 3,0 x 4,0 m và vị trí cửa là **giả định** | Bố trí ở mục 3 |
 | A5 | Quy mô: 1 phòng, 1 bác sỹ, 1 điều dưỡng, khoảng 75 lượt mỗi tuần | **Giả định** | Thiết bị, nhân sự, chi phí |
-| A6 | Ngân sách | **Chưa có** | Chọn mức thấp hay cao ở mục 7 |
+| A6 | Ngân sách khoảng 250 triệu đồng | Đã xác nhận 27/12/2026. **Giả định** đây là chi một lần, không gồm lương | Phân bổ ở mục 7 |
 | A7 | Mua bằng nguồn của trường, theo quy định đấu thầu | **Giả định** | Thời gian mua sắm |
 | A8 | Dùng chung cấp cứu, xét nghiệm, chẩn đoán hình ảnh, tiệt khuẩn với PKĐK | **Giả định** | Phải mua thêm thiết bị |
 | A9 | Người bệnh tự chi trả trong giai đoạn đầu | **Giả định**, vì chưa thấy thông tư bảo hiểm y tế cho YHGĐ được ban hành | Nguồn thu |
@@ -33,7 +33,7 @@ Bản 1, ngày 25/12/2026. Áp dụng cho bộ phận Y học gia đình (YHGĐ)
 
 | Khu | Yêu cầu | Loại | Căn cứ | Cách bố trí |
 |---|---|---|---|---|
-| Phòng YHGĐ | Tối thiểu 10 m² | Bắt buộc (suy luận: áp dụng như phòng chuyên khoa) | Nghị định 96/2023 (NĐ96), Điều 42 khoản 2a | Phòng riêng, đã có |
+| Phòng YHGĐ | Tối thiểu 10 m² | Bắt buộc (suy luận: áp dụng như phòng chuyên khoa) | Nghị định 96/2023 (NĐ96), Điều 42 khoản 2a | Phòng riêng 12 m², đã có |
 | Đón tiếp | Có khu đón tiếp người bệnh | Bắt buộc từ 01/01/2027 | Thông tư 46/2026, Phụ lục mục I | Dùng chung |
 | Biển hiệu, chỉ dẫn | Sơ đồ và biển chỉ dẫn đến các phòng | Bắt buộc | NĐ96 Điều 40 khoản 2b; Thông tư 46/2026 | Thêm biển "Y học gia đình" vào sơ đồ PKĐK |
 | Phòng cấp cứu | Tối thiểu 12 m² | Bắt buộc với PKĐK | NĐ96 Điều 42 khoản 2a | Dùng chung |
@@ -45,14 +45,14 @@ Bản 1, ngày 25/12/2026. Áp dụng cho bộ phận Y học gia đình (YHGĐ)
 
 ### 3.2. Sơ đồ minh họa phòng YHGĐ
 
-Ví dụ phòng 3,0 x 3,6 m (10,8 m²). Đây là hình minh họa, sẽ vẽ lại khi có kích thước và vị trí cửa thật.
+Phòng 12 m², giả định 3,0 x 4,0 m. Đây là hình minh họa, cần chỉnh theo chiều dài, chiều rộng, vị trí cửa và nguồn nước thật.
 
-![Sơ đồ minh họa phòng Y học gia đình 10,8 m²](so-do-phong-yhgd.svg)
+![Sơ đồ minh họa phòng Y học gia đình 12 m²](so-do-phong-yhgd.svg)
 
-- Lối đi giữa phòng khoảng 1,1 m, để xe lăn vào tới giường khám.
+- Có khoảng trống đường kính 1,5 m sau cửa để xe lăn quay (khi cửa đóng), lối đi giữa phòng khoảng 1,1 m.
 - Rèm che giường, bồn rửa tay gần cửa, hộp phản vệ ở vị trí lấy được ngay.
 - Có ghế cho người nhà, vì YHGĐ thường khám và tư vấn cùng gia đình.
-- Nếu chọn được, nên lấy phòng từ 12 đến 15 m² để khám người dùng xe lăn và tư vấn cả gia đình thoải mái hơn (đề xuất).
+- Phòng 12 m² không đủ chỗ cho khu thủ thuật riêng; thủ thuật làm ở phòng thủ thuật của PKĐK.
 
 ### 3.3. Đường đi của người bệnh
 
@@ -78,11 +78,11 @@ Chưa tìm thấy danh mục thiết bị bắt buộc riêng cho YHGĐ. Quy đ�
 | 1 | Cấp cứu phản vệ | Hộp thuốc trong phòng và trong túi khám tại nhà | **Bắt buộc:** NĐ96 Điều 42 khoản 3; Thông tư 51/2017, Điều 5 và Phụ lục V |
 | 1 | Kiểm soát nhiễm khuẩn | Rửa tay, thùng phân loại, hộp vật sắc nhọn | **Bắt buộc:** Thông tư 46/2026, mục I và IV |
 | 1 | Khám cơ bản | Giường, đèn, huyết áp kế, ống nghe, nhiệt kế, SpO2, cân, thước, đường huyết | Đề xuất, để chứng minh đủ thiết bị theo phạm vi |
-| 1 | Hồ sơ | Máy tính, máy in, kết nối bệnh án điện tử | **Bắt buộc có bệnh án điện tử:** Thông tư 13/2025, hạn 31/12/2026 |
+| 1 | Hồ sơ | Máy tính, máy in, kết nối bệnh án điện tử | **Bắt buộc có bệnh án điện tử:** Thông tư 13/2025, hạn 31/12/2026. Đã có, theo xác nhận 27/12/2026 |
 | 2 | Khám mở rộng | Đèn soi tai, soi đáy mắt, bộ khám thần kinh và bàn chân, bảng thị lực, thang đo | Đề xuất |
 | 2 | Khám tại nhà | Một túi khám | Đề xuất |
 | 3 | Khám từ xa | Camera, tai nghe, đường truyền dự phòng | **Bắt buộc có hạ tầng an toàn, bảo mật:** NĐ96 Điều 87 khoản 1 |
-| Chưa mua | Điện tim, khí dung, siêu âm, xét nghiệm | Dùng chung với PKĐK | Theo giả định A8 |
+| Chưa mua | Điện tim, khí dung, siêu âm, xét nghiệm | Dùng chung với PKĐK; điện tim có sẵn khoản để dành ở mục 7.1 | Theo giả định A8 |
 
 **Hộp phản vệ theo Phụ lục V, Thông tư 51/2017:** sơ đồ xử trí 1 bản; adrenalin 1 mg/1 ml 5 ống; methylprednisolon 40 mg 2 lọ; diphenhydramin 10 mg 5 ống; nước cất 10 ml 3 ống; bơm kim tiêm 10, 5, 1 ml mỗi loại 2 cái; kim 14-16G 2 cái; bông cồn 1 gói; dây garo 2 cái. PKĐK còn phải có oxy, bóng Ambu và mặt nạ người lớn, trẻ em, salbutamol xịt, dụng cụ đường thở, dịch truyền natri clorid 0,9% và các mục khác của Phụ lục V.
 
@@ -121,13 +121,12 @@ Mốc ngày là dự kiến và phụ thuộc câu trả lời của cơ quan c�
 
 | Thời gian | Việc | Người làm (đề xuất) |
 |---|---|---|
-| **Đến 31/12/2026** | Xác nhận bệnh án điện tử đã đáp ứng Thông tư 13/2025 | PKĐK, công nghệ thông tin |
-| Đến 31/12/2026 | Hỏi cơ quan cấp phép ba câu ở mục 8 | Người phụ trách dự án |
-| 04 đến 08/01/2027 | Đo phòng, kiểm kê thiết bị dùng chung, chốt điều dưỡng | Bác sỹ phụ trách, PKĐK |
-| 11 đến 15/01 | Duyệt danh sách thiết bị, ngân sách; lấy báo giá | Bác sỹ phụ trách, tài chính |
-| 18 đến 29/01 | Mua thiết bị ưu tiên 1, lắp biển chỉ dẫn, lập hồ sơ thiết bị, soạn Mẫu 02 và Mẫu 08 | Dự án |
+| **Đến 31/12/2026** | Hỏi cơ quan cấp phép ba câu ở mục 8 | Người phụ trách dự án |
+| 04 đến 08/01/2027 | Đo chi tiết phòng, kiểm kê thiết bị dùng chung, chốt điều dưỡng | Bác sỹ phụ trách, PKĐK |
+| 11 đến 15/01 | Duyệt danh sách thiết bị theo mục 7.1; lấy báo giá | Bác sỹ phụ trách, tài chính |
+| 18 đến 29/01 | Mua đợt 1, lắp biển chỉ dẫn, lập hồ sơ thiết bị, soạn Mẫu 02 và Mẫu 08 | Dự án |
 | **01/02** | Nộp hồ sơ điều chỉnh giấy phép | PKĐK |
-| Tháng 02 | Mua thiết bị ưu tiên 2, tập huấn cấp cứu phản vệ, chạy thử quy trình bằng tình huống giả định | Bác sỹ phụ trách |
+| Tháng 02 | Mua đợt 2, tập huấn cấp cứu phản vệ, chạy thử quy trình bằng tình huống giả định | Bác sỹ phụ trách |
 | **Khoảng 01/03** | Có kết quả nếu **không** thẩm định thực tế (15 ngày làm việc) | Cơ quan cấp phép |
 | **Khoảng 13/03** | Có kết quả nếu **có** thẩm định (40 ngày) | Cơ quan cấp phép |
 | Ngay sau khi được phép | Khám tại phòng và tại nhà; nộp công bố khám từ xa | Đội YHGĐ |
@@ -137,36 +136,41 @@ Các mốc kết quả tính từ khi hồ sơ hợp lệ, không phải bổ su
 
 **Hai điểm có thể làm lùi kế hoạch:**
 
-1. **Danh mục kỹ thuật.** Dự án đang chờ thông tư về phạm vi hành nghề YHGĐ, chưa có ngày ban hành. Nếu cơ quan cấp phép yêu cầu phải có danh mục này, mốc 01/02 không còn đúng và phải tính lại từ ngày thông tư có hiệu lực. Khi đó nên chỉ mua thiết bị ưu tiên 1.
+1. **Danh mục kỹ thuật.** Dự án đang chờ thông tư về phạm vi hành nghề YHGĐ, chưa có ngày ban hành. Nếu cơ quan cấp phép yêu cầu phải có danh mục này, mốc 01/02 không còn đúng và phải tính lại từ ngày thông tư có hiệu lực. Khi đó nên chỉ mua đợt 1, hoãn đợt 2.
 2. **Nghị định sửa đổi NĐ96.** Tra lại ngày 25/12/2026 vẫn chưa thấy bản ban hành; dự thảo dự kiến hiệu lực 01/03/2027, trùng lúc chờ kết quả.
 
 ## 7. Khung chi phí
 
-### 7.1. Chi một lần (triệu đồng)
+### 7.1. Phân bổ ngân sách 250 triệu đồng (chi một lần, triệu đồng)
 
-"Tham khảo" là giá tìm được trên mạng hoặc trong văn bản. Khoảng thấp và cao là **ước tính của bản kế hoạch** từ các giá đó; nhóm ghi "Giả định" thì chưa có giá đối chiếu.
+Số tiền là **mức dự toán do bản kế hoạch đề xuất**, sẽ thay bằng báo giá thật. "Tham khảo" là giá tìm được trên mạng hoặc trong văn bản; nhóm ghi "Giả định" thì chưa có giá đối chiếu.
 
-| Nhóm | Thấp | Cao | Tham khảo |
+| Nhóm | Đợt 1, trước khi nộp hồ sơ | Đợt 2, trong khi chờ | Tham khảo |
 |---|---:|---:|---|
-| Giường khám, rèm, đèn khám | 4 | 20 | Giường khám inox 2,25; đèn khám 0,95 [1, 2]. Mức tối đa cho bàn khám 17 [3] |
-| Bàn ghế, tủ | 5 | 15 | Giả định |
-| Máy tính, máy in, camera, tai nghe | 18 | 35 | Giả định |
-| Rửa tay, thùng chất thải | 1 | 10 | Giả định; mức cao nếu phải lắp bồn và ống nước |
-| Huyết áp kế, ống nghe, nhiệt kế, đường huyết | 3 | 10 | Huyết áp kế cơ 0,35 [4]; phần còn lại giả định |
-| Máy đo SpO2 | 0,5 | 4 | Phổ biến 0,2 đến 3 [5] |
-| Cân, thước, cân trẻ em | 2 | 8 | Cân 0,65; cân trẻ em 0,6 [4] |
-| Đèn soi tai, soi đáy mắt | 5 | 40 | Mức tối đa cho đèn soi đáy mắt 26 [3]; đèn soi tai giả định |
-| Bộ khám thần kinh, bàn chân, thị lực | 1 | 4 | Giả định |
-| Hộp phản vệ trong phòng | 0,5 | 1,5 | Giả định |
-| **Cộng phòng YHGĐ** | **40** | **147,5** | |
-| Túi khám tại nhà, gồm máy tính bảng và hộp phản vệ | 11,5 | 34 | Giả định |
-| Biển chỉ dẫn, chỉnh trang phòng | 5 | 50 | Giả định; phòng đã có |
-| Phí điều chỉnh phạm vi chuyên môn | 4,3 | 4,3 | Thông tư 59/2023/TT-BTC. Mức giảm 2,15 chỉ đến hết 31/12/2026 |
-| **Cộng** | **60,8** | **235,8** | |
-| Dự phòng 10% | 6,1 | 23,6 | |
-| **Tổng** | **66,9** | **259,4** | |
+| Giường khám, rèm, đèn khám | 12 |  | Giường khám inox 2,25; đèn khám 0,95 [1, 2]. Mức tối đa cho bàn khám 17 [3] |
+| Bàn ghế, tủ có khóa | 12 |  | Giả định |
+| Máy tính, máy in, camera, tai nghe | 28 |  | Giả định |
+| Rửa tay, thùng chất thải | 6 |  | Giả định; tăng nếu phải kéo thêm ống nước |
+| Huyết áp kế, ống nghe, nhiệt kế, đường huyết | 8 |  | Huyết áp kế cơ 0,35 [4]; phần còn lại giả định |
+| Máy đo SpO2 | 3 |  | Phổ biến 0,2 đến 3 [5] |
+| Cân, thước, cân trẻ em | 5 |  | Cân 0,65; cân trẻ em 0,6 [4] |
+| Hộp phản vệ trong phòng | 1 |  | Giả định |
+| Biển chỉ dẫn, chỉnh trang phòng | 25 |  | Giả định; phòng đã có |
+| Phí điều chỉnh phạm vi chuyên môn | 4,3 |  | Thông tư 59/2023/TT-BTC. Mức giảm 2,15 chỉ đến hết 31/12/2026 |
+| Đèn soi tai, soi đáy mắt |  | 28 | Mức tối đa cho đèn soi đáy mắt 26 [3]; đèn soi tai giả định |
+| Bộ khám thần kinh, bàn chân, thị lực |  | 3 | Giả định |
+| Túi khám tại nhà, gồm máy tính bảng và hộp phản vệ |  | 25 | Giả định |
+| **Cộng** | **104,3** | **56** | |
 
-Nếu không dùng chung được máy điện tim, cộng thêm khoảng 70 triệu đồng trở lên: một danh mục năm 2025 ở Hà Tĩnh ghi máy 6 kênh giá 68 triệu [6], còn mức tối đa trong phụ lục của Hà Nội là 198 triệu [3].
+| Tổng hợp | Triệu đồng |
+|---|---:|
+| Đợt 1 và đợt 2 | 160,3 |
+| Dự phòng 10% | 16 |
+| **Dự toán** | **176,3** |
+| Để dành, chưa phân bổ | 73,7 |
+| **Ngân sách** | **250** |
+
+**Dùng khoản để dành thế nào (đề xuất):** giữ cho máy điện tim nếu PKĐK không cho dùng chung. Một danh mục năm 2025 ở Hà Tĩnh ghi máy 6 kênh giá 68 triệu [6]; tính 70 triệu thì tổng là 246,3 triệu, vẫn trong ngân sách nhưng gần như hết phần dư. Máy đắt hơn sẽ vượt ngân sách (mức tối đa trong phụ lục của Hà Nội là 198 triệu [3]). Nếu dùng chung được, nên giữ khoản này cho thiết bị phát sinh khi có danh mục kỹ thuật.
 
 ### 7.2. Chi hằng tháng (triệu đồng)
 
@@ -181,17 +185,17 @@ Lương trong tin tuyển dụng là của khu vực tư, có thể khác thang 
 
 ### 7.3. Lưu ý khi mua sắm bằng nguồn của trường
 
-- **Mua sắm giá trị nhỏ:** theo bài tổng hợp về Nghị định 349/2026/NĐ-CP, từ 09/9/2026, nội dung mua sắm không quá **100 triệu đồng** do thủ trưởng đơn vị quyết định, có đủ hóa đơn, chứng từ. Không chia nhỏ gói để nằm dưới ngưỡng. Cần phòng tài chính của trường xác nhận cách áp dụng.
+- **Mua sắm giá trị nhỏ:** theo bài tổng hợp về Nghị định 349/2026/NĐ-CP, từ 09/9/2026, nội dung mua sắm không quá **100 triệu đồng** do thủ trưởng đơn vị quyết định, có đủ hóa đơn, chứng từ. Dự toán mua sắm của kế hoạch này vượt 100 triệu nếu tính gộp, nên có thể phải theo thủ tục lựa chọn nhà thầu; cũng theo bài này, hạn mức chỉ định thầu cho dự toán mua sắm là 01 tỷ đồng. Chia hai đợt là theo tiến độ, không phải để nằm dưới ngưỡng. Cần phòng tài chính của trường xác nhận cách áp dụng.
 - **Tiêu chuẩn, định mức:** Hà Nội có phụ lục về số lượng và mức giá tối đa cho thiết bị chuyên dùng của Bệnh viện Nhi Hà Nội [3]. Cần hỏi trường đã có định mức riêng cho PKĐK chưa, trước khi lập dự toán.
 
 ## 8. Việc cần quyết và cần hỏi
 
 **Cần người phụ trách dự án cho biết, theo thứ tự ưu tiên:**
 
-1. Ngân sách tối đa cho đợt đầu.
-2. Kích thước phòng, vị trí cửa, cửa sổ, nguồn nước.
-3. Đã có điều dưỡng cho YHGĐ chưa, và ai thay bác sỹ khi vắng.
-4. Thiết bị PKĐK cho dùng chung, nhất là máy điện tim.
+1. PKĐK có cho dùng chung máy điện tim không (quyết định khoản để dành ở mục 7.1).
+2. Đã có điều dưỡng cho YHGĐ chưa, và ai thay bác sỹ khi vắng.
+3. Chiều dài, chiều rộng phòng, vị trí cửa, cửa sổ, nguồn nước.
+4. Ngân sách 250 triệu có phải chỉ cho chi một lần không.
 
 **Cần hỏi cơ quan cấp phép (suy luận là Sở Y tế Hà Nội):**
 
